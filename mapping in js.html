@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+</head>
+
+<body>
+
+<p>Multiply every element in the arry with 10</p>
+<p id="product_value"></p>
+
+
+
+
+<button onclick="ascending()">Ascending order></button>
+<button onclick="descending()">Descending order></button>
+<p id="result"></p>
+
+<br>
+
+<button onclick="descending()">Try it</button>
+<p id="result"></p>
+
+    <script>
+var points = [40,100,1,5,25,10];
+document.getElementById("result").innerHTML = points;
+function ascending() {
+points.sort(function(a, b){return a - b});
+document.getElementById("result").innerHTML = points;
+}
+    function descending() {
+        points.sort(function (a, b) { return b - a });
+        document.getElementById("result").innerHTML = points;
+    }
+
+
+var number = [28,6,19,95];
+
+function myFunction(num){
+ return num * 10;
+}
+var newarry = numbers.map(myFunction);
+document.getElementById("product_value").innerHTML = newarry;
+
+function myFunction(){
+
+    var x = 10;
+    var y = 20;
+    var a = eval("x + y") + "<br>";
+    var b = eval("2 * 2") + "<br>";
+    var c = eval("y - x") + "<br>";
+}
+
+var res= a + b +c;
+document.getElementById("res").innerHTML = res;
+    </script>
+
+</body>
+
+</html>
